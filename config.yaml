@@ -1,0 +1,26 @@
+server:
+  addr: "0.0.0.0:9000"
+  data_dir: "/var/lib/searchcloud233"
+
+cluster:
+  node_id: "node-1"
+  seeds: []
+  raft:
+    election_tick: 10
+    heartbeat_tick: 3
+
+storage:
+  tier: ssd
+  lsm:
+    memtable_size: 64MB
+    bloom_filter_bits: 10
+    compaction_concurrency: 4
+
+index:
+  default_replicas: 3
+  default_replication: sync
+
+tiering:
+  auto_migrate: true
+  hot_to_warm_days: 7
+  warm_to_cold_days: 30

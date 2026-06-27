@@ -1,0 +1,10 @@
+golang.org/x/net v0.40.0 h1:QdnMpi54gUKli/xdJ6YfmVB9D3PQoqMygQ9r4OqDymM4=
+golang.org/x/net v0.40.0/go.mod h1:5DUWp5BLGYmXObLlpbDhdsm1m4dNHZaMHZB6OGATGL4=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20250519163702-67d0987098b1 h1:Bx9dYjCSH6mX52fFgkC/4F3aQD8GKiLh6e9hJvqsU5Y=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20250519163702-67d0987098b1/go.mod h1:14K0tLpiY1hN2UaHfMnPF38dBaCnZK6p0Ebe76KO7IcM=
+google.golang.org/grpc v1.72.0 h1:7ESuAVh9bCNxgBFtJR6LbfK2gveqLW+YqT3lkCq7lhI=
+google.golang.org/grpc v1.72.0/go.mod h1:b0Uj7B1w7ZGWHHZNvHfA8V+g5bM+YT8rA0pT8G0N6P8=
+google.golang.org/protobuf v1.36.6 h1:z7PqAp2D0htqpFWZkV0IUBSKh5XBG32lbM5kVD4mBFo=
+google.golang.org/protobuf v1.36.6/go.mod h1:jLKjRSZwWRjkW8uiRNXqWdyfiuosYVEjZjTEa/QSmA=
+gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYr7HQg=
+gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E26AFpRlOyc1wA2jQsRhe22k9jkA=
