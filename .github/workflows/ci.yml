@@ -60,7 +60,9 @@ jobs:
           sleep 1
           ./searchcloud233-server -config test-config-node3.yaml &
           sleep 3
-          curl -f http://localhost:8080/v1/cluster/status || exit 1
+          curl -f http://localhost:8081/v1/cluster/status || exit 1
+          curl -f http://localhost:8082/v1/cluster/status || exit 1
+          curl -f http://localhost:8083/v1/cluster/status || exit 1
           pkill -f searchcloud233-server
 
   docker-cluster-tests:

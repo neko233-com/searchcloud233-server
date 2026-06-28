@@ -1,6 +1,6 @@
 module searchcloud233-server
 
-go 1.26
+go 1.23.0
 
 require (
 	google.golang.org/grpc v1.72.0
