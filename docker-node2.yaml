@@ -1,0 +1,28 @@
+server:
+  addr: "0.0.0.0:9000"
+  rest_addr: ":8080"
+  data_dir: "/data/node2"
+
+cluster:
+  node_id: "node-2"
+  seeds:
+    - "node1:9000"
+  raft:
+    election_tick: 10
+    heartbeat_tick: 3
+
+storage:
+  tier: ssd
+  lsm:
+    memtable_size: 64MB
+    bloom_filter_bits: 10
+    compaction_concurrency: 4
+
+index:
+  default_replicas: 3
+  default_replication: sync
+
+tiering:
+  auto_migrate: true
+  hot_to_warm_days: 7
+  warm_to_cold_days: 30

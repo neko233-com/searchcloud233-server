@@ -8,14 +8,14 @@ services:
       - "9001:9000"
       - "8081:8080"
     volumes:
-      - ./test-config-node1.yaml:/app/config.yaml
+      - ./docker-node1.yaml:/app/config.yaml
     networks:
       - sc233-net
     healthcheck:
       test: ["CMD", "wget", "-q", "--spider", "http://localhost:8080/v1/cluster/status"]
       interval: 5s
       timeout: 3s
-      retries: 5
+      retries: 10
 
   node2:
     build: .
@@ -24,7 +24,7 @@ services:
       - "9002:9000"
       - "8082:8080"
     volumes:
-      - ./test-config-node2.yaml:/app/config.yaml
+      - ./docker-node2.yaml:/app/config.yaml
     networks:
       - sc233-net
     depends_on:
@@ -38,7 +38,7 @@ services:
       - "9003:9000"
       - "8083:8080"
     volumes:
-      - ./test-config-node3.yaml:/app/config.yaml
+      - ./docker-node3.yaml:/app/config.yaml
     networks:
       - sc233-net
     depends_on:
