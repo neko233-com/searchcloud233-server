@@ -36,8 +36,12 @@ func (s *Server) Start() error {
 	pb.RegisterSearchCloudServer(s.grpcSrv, grpcServer)
 
 	gateway := NewRESTGateway(grpcServer)
+	restAddr := s.cfg.Server.RESTAddr
+	if restAddr == "" {
+		restAddr = ":8080"
+	}
 	s.httpSrv = &http.Server{
-		Addr:    ":8080",
+		Addr:    restAddr,
 		Handler: gateway.Handler(),
 	}
 
@@ -49,7 +53,7 @@ func (s *Server) Start() error {
 	}()
 
 	go func() {
-		log.Printf("SearchCloud233 REST listening on :8080")
+		log.Printf("SearchCloud233 REST listening on %s", restAddr)
 		if err := s.httpSrv.ListenAndServe(); err != nil && err != http.ErrServerClosed {
 			log.Printf("REST serve: %v", err)
 		}

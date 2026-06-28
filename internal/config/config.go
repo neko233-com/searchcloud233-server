@@ -15,8 +15,9 @@ type Config struct {
 }
 
 type ServerConfig struct {
-	Addr    string `yaml:"addr"`
-	DataDir string `yaml:"data_dir"`
+	Addr     string `yaml:"addr"`
+	RESTAddr string `yaml:"rest_addr"`
+	DataDir  string `yaml:"data_dir"`
 }
 
 type ClusterConfig struct {
