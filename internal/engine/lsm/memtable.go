@@ -77,3 +77,13 @@ func (m *Memtable) Snapshot() []entry {
 	copy(out, m.entries)
 	return out
 }
+
+func (m *Memtable) Range(fn func(key, value []byte) bool) {
+	m.mu.RLock()
+	defer m.mu.RUnlock()
+	for _, e := range m.entries {
+		if !fn(e.key, e.value) {
+			break
+		}
+	}
+}
